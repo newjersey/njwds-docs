@@ -20,7 +20,7 @@
     "@astrojs/markdown-remark": "^7.3.10",
     "@astrojs/starlight": "^0.43.1",
     "@newjersey/feedback-widget": "^0.8.3",
-    "@newjersey/njwds": "^2.12.0",
+    "@newjersey/njwds": "^2.12.1",
     "astro": "^7.4.13",
     "astro-auto-import": "^0.6.0",
     "remark-gfm": "^4.0.1",
@@ -28,7 +28,7 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "@axe-core/playwright": "^4.14.0",
+    "@axe-core/playwright": "^4.14.1",
     "@eslint/js": "^10.0.1",
     "@playwright/test": "^1.65.1",
     "@types/eslint__js": "^9.14.0",
@@ -40,7 +40,7 @@
     "eslint-plugin-astro": "^3.2.1",
     "husky": "^9.1.7",
     "jiti": "^2.7.0",
-    "lint-staged": "^17.6.1",
+    "lint-staged": "^17.6.2",
     "prettier": "^3.10.1",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.72.2"
