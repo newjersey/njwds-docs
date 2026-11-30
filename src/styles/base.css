@@ -63,8 +63,9 @@ table code {
   overflow: auto;
   width: 100%;
 
-  th, td {
-      vertical-align: top;
+  th,
+  td {
+    vertical-align: top;
   }
 
   @media (min-width: 30rem) {
