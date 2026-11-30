@@ -41,7 +41,7 @@
 /* Makes grid columns visible in layout grid examples */
 .docs-grid-example .grid-row:not([class*="grid-gap"]) [class*="grid-col"] {
   border: 1px solid;
-  padding: 1rem;
+  padding: .5rem;
 }
 .docs-grid-example [class*="grid-col"] {
   background-color: #e1e7f1;
