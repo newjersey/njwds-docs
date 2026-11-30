@@ -2,33 +2,61 @@
 /**
  * Example usage:
  *
- * <GroveColorBlock color="#003366" />
+ * <GroveColorBlock color="#003366" />, <GroveColorBlock class="bg-blue" />,
+ * or <GroveColorBlock class="text-blue" color="#0076d6" />
  *
  * - color: the hex code to display as a small color swatch.
+ * - class: utility class(es) (e.g. bg-blue) that supply the swatch color.
+ *   A text-* class renders sample text instead, since a text color has
+ *   nothing to show on an empty square. Pass its hex as `color` so the
+ *   sample sits on whichever of black or white gives more contrast;
+ *   without it the sample defaults to black.
  * - The hex is exposed to screen readers via aria-label. Pair this with
  *   visible hex text nearby so colorblind/low-vision users can read the value.
  */
 interface Props {
   color?: string;
+  class?: string;
 }
 
-const { color } = Astro.props;
+const { color, class: className } = Astro.props;
+const isTextColor = className?.startsWith("text-");
+
+/** WCAG 2.2 relative luminance of a #rgb or #rrggbb hex color. */
+function relativeLuminance(hex: string): number {
+  const digits = hex.replace("#", "");
+  const fullHex = digits.length === 3 ? [...digits].map((d) => d + d).join("") : digits;
+  const [r, g, b] = [0, 2, 4].map((i) => {
+    const channel = parseInt(fullHex.slice(i, i + 2), 16) / 255;
+    return channel <= 0.04045 ? channel / 12.92 : ((channel + 0.055) / 1.055) ** 2.4;
+  });
+  return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+}
+
+/** Picks the black or white background with the higher contrast ratio against the text color. */
+function contrastingBackground(hex?: string): string {
+  if (!hex) return "bg-black";
+  const luminance = relativeLuminance(hex);
+  const contrastOnBlack = (luminance + 0.05) / 0.05;
+  const contrastOnWhite = 1.05 / (luminance + 0.05);
+  return contrastOnBlack >= contrastOnWhite ? "bg-black" : "bg-white";
+}
 ---
 
-{color && (
-  <div
-    class="grove-color-block"
-    style={`background-color: ${color};`}
+{isTextColor ? (
+  <span
+    class:list={["padding-05 display-inline-block radius-sm line-height-sans-1", contrastingBackground(color), className]}
     role="img"
-    aria-label={`Color swatch for: ${color}`}
+    aria-label={`Text color sample for: ${className}`}
+  >
+    Trenton
+  </span>
+) : (color || className) && (
+  <div
+    class:list={["height-4 width-4 radius-sm grove-color-block", className]}
+    style={color && `background-color: ${color};`}
+    role="img"
+    aria-label={`Color swatch for: ${color || className}`}
   >
   </div>
 )}
-
-<style>
-  .grove-color-block {
-    width: 2rem;
-    height: 2rem;
-    border-radius: 2px;
-  }
-</style>
