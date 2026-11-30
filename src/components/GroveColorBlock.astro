@@ -2,25 +2,27 @@
 /**
  * Example usage:
  *
- * <GroveColorBlock color="#003366" />
+ * <GroveColorBlock color="#003366" /> or <GroveColorBlock class="bg-blue" />
  *
  * - color: the hex code to display as a small color swatch.
+ * - class: utility class(es) (e.g. bg-blue) that supply the swatch color.
  * - The hex is exposed to screen readers via aria-label. Pair this with
  *   visible hex text nearby so colorblind/low-vision users can read the value.
  */
 interface Props {
   color?: string;
+  class?: string;
 }
 
-const { color } = Astro.props;
+const { color, class: className } = Astro.props;
 ---
 
-{color && (
+{(color || className) && (
   <div
-    class="grove-color-block"
-    style={`background-color: ${color};`}
+    class:list={["grove-color-block", className]}
+    style={color && `background-color: ${color};`}
     role="img"
-    aria-label={`Color swatch for: ${color}`}
+    aria-label={`Color swatch for: ${color || className}`}
   >
   </div>
 )}
