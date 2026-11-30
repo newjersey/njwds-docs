@@ -62,6 +62,12 @@ table code {
   display: block;
   overflow: auto;
   width: 100%;
+
+  th,
+  td {
+    vertical-align: top;
+  }
+
   @media (min-width: 30rem) {
     display: table;
   }
