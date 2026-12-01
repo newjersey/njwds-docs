@@ -136,3 +136,16 @@ a.site-title {
     height: calc(100vh - var(--sl-nav-height));
   }
 }
+
+.sl-markdown-content .usa-accordion summary:not(:where(.not-content *))::before {
+  display: none;
+}
+
+.sl-markdown-content .usa-accordion details:not(:where(.not-content *)) {
+  padding-inline-start: 0;
+  border: 0;
+}
+
+.sl-markdown-content .usa-accordion {
+  margin-top: 1rem;
+}
