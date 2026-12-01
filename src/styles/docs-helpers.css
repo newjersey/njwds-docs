@@ -38,6 +38,11 @@
   background-color: var(--grove-gray-cool-5);
 }
 
+.docs-grid-example {
+    font-family: Roboto Mono Web, Bitstream Vera Sans Mono, Consolas, Courier, monospace;
+    font-size: .89rem;
+}
+
 /* Makes grid columns visible in layout grid examples */
 .docs-grid-example .grid-row:not([class*="grid-gap"]) [class*="grid-col"] {
   border: 1px solid;
@@ -46,4 +51,14 @@
 .docs-grid-example [class*="grid-col"] {
   background-color: #e1e7f1;
   text-align: center;
+}
+
+.docs-grid-example [class*=grid-gap] [class*=grid-col]>* {
+    background-color: #fff;
+    border: 1px solid;
+    padding: 1rem;
+}
+
+.docs-grid-example .grid-row {
+    margin-top: .5rem;
 }
