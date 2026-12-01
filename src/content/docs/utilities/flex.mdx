@@ -15,6 +15,10 @@ CSS Properties: `align-items`, `align-self`, `flex`, `flex-direction`, `flex-wra
 ### Flex 
 CSS Property: `flex`
 
+Sets how much of a row's free space an item takes up. `.flex-1` through `.flex-12` share the space in 
+proportion, so a `.flex-2` item is twice as wide as a `.flex-1` item in the same row. `.flex-fill` works 
+the same as `.flex-1`, and `.flex-auto` sizes an item to its content.
+
 <section class="utility-examples not-content">
   <div class="grid-row grid-gap-sm margin-bottom-1">
     <div class="grid-col flex-1">
@@ -261,19 +265,12 @@ CSS Property: `flex`
   </div>
 </section>
 
-
-#### Code 
-
 <div class="usa-accordion">
   <details>
     <summary class="usa-accordion__button">
-      <h2 class="usa-accordion__heading">First</h2>
+      <span class="usa-accordion__heading">View code for `flex` examples</span>
     </summary>
     <div class="usa-accordion__content usa-prose">
-      Content
-    </div>
-  </details>
-</div>
 
 ```html
 <div class="grid-row">
@@ -325,71 +322,158 @@ CSS Property: `flex`
   <div class="grid-col flex-fill"></div>
 </div>
 ```
+    </div>
+  </details>
+</div>
 
 ### Flex direction 
 CSS Property: `flex-direction` 
 
-<div class="docs-grid-example not-content">
-<div class="grid-row flex-column">
-  <div class="grid-col">flex-column</div>
-  <div class="grid-col">flex-column</div>
-</div>
-<div class="grid-row flex-row">
-  <div class="grid-col">flex-row</div>
-  <div class="grid-col">flex-row</div>
-</div>
+Sets whether items line up side by side (`.flex-row`) or stack top to bottom (`.flex-column`).
+
+#### flex-column
+
+<div class="grid-row flex-column margin-top-2 not-content">
+  <div class="grid-col flex-1 padding-1px margin-top-0">
+    <div class="height-6 bg-secondary-light">
+    </div>
+  </div>
+  <div class="grid-col flex-1 padding-1px margin-top-0">
+    <div class="height-6 bg-secondary-light">
+    </div>
+  </div>
 </div>
 
-#### Code 
+#### flex-row
+
+<div class="grid-row flex-row margin-top-2 not-content">
+  <div class="grid-col flex-1 padding-1px margin-top-0">
+    <div class="height-6 bg-secondary-light">
+    </div>
+  </div>
+  <div class="grid-col flex-1 padding-1px margin-top-0">
+    <div class="height-6 bg-secondary-light">
+    </div>
+  </div>
+</div>
+
+<div class="usa-accordion">
+  <details>
+    <summary class="usa-accordion__button">
+      <span class="usa-accordion__heading">View code for `flex-direction` examples</span>
+    </summary>
+    <div class="usa-accordion__content usa-prose">
 
 ```html
-<div class="grid-row flex-column">
-  <div class="grid-col">flex-column</div>
-  <div class="grid-col">flex-column</div>
+<div class="grid-row flex-column margin-top-2 not-content">
+  <div class="grid-col flex-1 padding-1px margin-top-0">
+    <div class="height-6 bg-secondary-light">
+    </div>
+  </div>
+  <div class="grid-col flex-1 padding-1px margin-top-0">
+    <div class="height-6 bg-secondary-light">
+    </div>
+  </div>
 </div>
-<div class="grid-row flex-row">
-  <div class="grid-col">flex-row</div>
-  <div class="grid-col">flex-row</div>
+
+<div class="grid-row flex-row margin-top-2 not-content">
+  <div class="grid-col flex-1 padding-1px margin-top-0">
+    <div class="height-6 bg-secondary-light">
+    </div>
+  </div>
+  <div class="grid-col flex-1 padding-1px margin-top-0">
+    <div class="height-6 bg-secondary-light">
+    </div>
+  </div>
 </div>
 ```
+    </div>
+  </details>
+</div>
 
 ### Flex wrap 
 CSS Property: `flex-wrap` 
 
-<div class="docs-grid-example not-content">
-  <div class="grid-row flex-wrap">
-    <div class="grid-col-6">flex-wrap</div>
-    <div class="grid-col-6">flex-wrap</div>
-    <div class="grid-col-6">flex-wrap</div>
+Sets whether items move to a new line when they run out of room. `.flex-wrap` lets them wrap, and 
+`.flex-no-wrap` keeps them on one line. The items shrink to fit, and only overflow their container 
+when they can't shrink any further.
+
+**Small screens**: Content that doesn't wrap can force sideways scrolling at narrow widths or when 
+users zoom in. Check `.flex-no-wrap` layouts at narrow widths.
+
+#### wrap
+
+<div class="grid-row flex-wrap not-content">
+  <div class="grid-col-6 padding-1px">
+    <div class="height-6 bg-secondary-light"></div>
   </div>
-  <div class="grid-row flex-no-wrap">
-    <div class="grid-col-6">flex-no-wrap</div>
-    <div class="grid-col-6">flex-no-wrap</div>
-    <div class="grid-col-6">flex-no-wrap</div>
+  <div class="grid-col-6 padding-1px">
+    <div class="height-6 bg-secondary-light"></div>
+  </div>
+  <div class="grid-col-6 padding-1px">
+    <div class="height-6 bg-secondary-light"></div>
   </div>
 </div>
 
-#### Code 
+#### nowrap
+
+<div class="grid-row flex-no-wrap not-content">
+  <div class="grid-col-6 padding-1px">
+    <div class="height-6 bg-secondary-light"></div>
+  </div>
+  <div class="grid-col-6 padding-1px">
+    <div class="height-6 bg-secondary-light"></div>
+  </div>
+  <div class="grid-col-6 padding-1px">
+    <div class="height-6 bg-secondary-light"></div>
+  </div>
+</div>
+
+<div class="usa-accordion">
+  <details>
+    <summary class="usa-accordion__button">
+      <span class="usa-accordion__heading">View code for `flex-wrap` examples</span>
+    </summary>
+    <div class="usa-accordion__content usa-prose">
 
 ```html 
-<div class="grid-row flex-wrap">
-  <div class="grid-col-6"></div>
-  <div class="grid-col-6"></div>
-  <div class="grid-col-6"></div>
+<div class="grid-row flex-wrap not-content">
+  <div class="grid-col-6 padding-1px">
+    <div class="height-6 bg-secondary-light"></div>
+  </div>
+  <div class="grid-col-6 padding-1px">
+    <div class="height-6 bg-secondary-light"></div>
+  </div>
+  <div class="grid-col-6 padding-1px">
+    <div class="height-6 bg-secondary-light"></div>
+  </div>
 </div>
 
-<div class="grid-row flex-no-wrap">
-  <div class="grid-col-6"></div>
-  <div class="grid-col-6"></div>
-  <div class="grid-col-6"></div>
+<div class="grid-row flex-no-wrap not-content">
+  <div class="grid-col-6 padding-1px">
+    <div class="height-6 bg-secondary-light"></div>
+  </div>
+  <div class="grid-col-6 padding-1px">
+    <div class="height-6 bg-secondary-light"></div>
+  </div>
+  <div class="grid-col-6 padding-1px">
+    <div class="height-6 bg-secondary-light"></div>
+  </div>
 </div>
 ```
+
+    </div>
+  </details>
+</div>
 
 ### Flex align 
 CSS Property: `align-items` 
 
+Lines up all items across the container, at the start, center, or end, or stretched to fill it. In a row, 
+this aligns items vertically; in a column, it aligns them horizontally. `.flex-align-baseline` lines items up along their text.
 
 #### flex-column 
+
 <div class="docs-grid-example not-content">
 <div class="display-flex flex-column flex-align-start">
   <div class="grid-col-3 border">flex-align-start</div>
@@ -421,36 +505,34 @@ CSS Property: `align-items`
 
 #### flex-row
 
-<div class="display-flex flex-row flex-align-start">
-  <div class="border">flex-align-start</div>
-  <div class="border">2</div>
-  <div class="border">3</div>
-  <div class="border">4</div>
+<div class="display-flex flex-row flex-align-start height-10 border margin-top-2 padding-1">
+  <div class="border grid-col">flex-align-start</div>
+  <div class="border grid-col">2</div>
 </div>
 
-<div class="display-flex flex-row flex-align-center">
-  <div class="border">flex-align-center</div>
-  <div class="border">2</div>
-  <div class="border">3</div>
-  <div class="border">4</div>
+<div class="display-flex flex-row flex-align-center height-10 border margin-top-2 padding-1">
+  <div class="border grid-col">flex-align-center</div>
+  <div class="border grid-col">2</div>
 </div>
 
-<div class="display-flex flex-row flex-align-end">
-  <div class="border">flex-align-end</div>
-  <div class="border">2</div>
-  <div class="border">3</div>
-  <div class="border">4</div>
+<div class="display-flex flex-row flex-align-end height-10 border margin-top-2 padding-1">
+  <div class="border grid-col">flex-align-end</div>
+  <div class="border grid-col">2</div>
 </div>
 
-<div class="display-flex flex-row flex-align-stretch">
-  <div class="border">flex-align-stretch</div>
-  <div class="border">2</div>
-  <div class="border">3</div>
-  <div class="border">4</div>
+<div class="display-flex flex-row flex-align-stretch height-10 border margin-top-2 padding-1">
+  <div class="border grid-col">flex-align-stretch</div>
+  <div class="border grid-col">2</div>
 </div>
 </div>
 
-#### Code 
+<div class="usa-accordion">
+  <details>
+    <summary class="usa-accordion__button">
+      <span class="usa-accordion__heading">View code for `flex-align` examples</span>
+    </summary>
+    <div class="usa-accordion__content usa-prose">
+
 ```html
 <div class="display-flex flex-column flex-align-start">
   <div class="example">1</div>
@@ -509,8 +591,15 @@ CSS Property: `align-items`
 </div>
 ```
 
+    </div>
+  </details>
+</div>
+
 ### Flex align self
 CSS Property: `align-self` 
+
+Aligns a single item differently from the rest. It overrides the container's `.flex-align-*` setting 
+for that item only.
 
 <div class="docs-grid-example not-content">
   <div class="display-flex flex-column">
@@ -521,7 +610,13 @@ CSS Property: `align-self`
   </div>
 </div>
 
-#### Code 
+<div class="usa-accordion">
+  <details>
+    <summary class="usa-accordion__button">
+      <span class="usa-accordion__heading">View code for `align-self` examples</span>
+    </summary>
+    <div class="usa-accordion__content usa-prose">
+
 ```html
 <div class="display-flex flex-column">
   <div class="flex-align-self-start"></div>
@@ -531,130 +626,153 @@ CSS Property: `align-self`
 </div>
 ```
 
+    </div>
+  </details>
+</div>
+
 ### Flex justify 
 CSS Property: `justify-content` 
 
+Sets where items sit along the direction they flow, and how leftover space is shared between them. 
+`.flex-justify` pushes the first and last items to the edges and spaces the rest evenly between them.
+
 <div class="docs-grid-example not-content">
-<div class="display-flex flex-column flex-justify">
-  <div class="example">1</div>
-  <div class="example">2</div>
-  <div class="example">3</div>
-  <div class="example">4</div>
+<div class="display-flex flex-column flex-justify height-card">
+  <div class="border">1</div>
+  <div class="border">2</div>
+  <div class="border">3</div>
+  <div class="border">4</div>
 </div>
 
-<div class="display-flex flex-column flex-justify-start">
-  <div class="example">1</div>
-  <div class="example">2</div>
-  <div class="example">3</div>
-  <div class="example">4</div>
+<div class="display-flex flex-column flex-justify-start height-card">
+  <div class="border">1</div>
+  <div class="border">2</div>
+  <div class="border">3</div>
+  <div class="border">4</div>
 </div>
 
-<div class="display-flex flex-column flex-justify-center">
-  <div class="example">1</div>
-  <div class="example">2</div>
-  <div class="example">3</div>
-  <div class="example">4</div>
+<div class="display-flex flex-column flex-justify-center height-card">
+  <div class="border">1</div>
+  <div class="border">2</div>
+  <div class="border">3</div>
+  <div class="border">4</div>
 </div>
 
-<div class="display-flex flex-column flex-justify-end">
-  <div class="example">1</div>
-  <div class="example">2</div>
-  <div class="example">3</div>
-  <div class="example">4</div>
+<div class="display-flex flex-column flex-justify-end height-card">
+  <div class="border">1</div>
+  <div class="border">2</div>
+  <div class="border">3</div>
+  <div class="border">4</div>
 </div>
 
-<div class="display-flex flex-row flex-justify">
-  <div class="example">1</div>
-  <div class="example">2</div>
-  <div class="example">3</div>
-  <div class="example">4</div>
+<div class="display-flex flex-row flex-justify height-10">
+  <div class="border">1</div>
+  <div class="border">2</div>
+  <div class="border">3</div>
+  <div class="border">4</div>
 </div>
 
-<div class="display-flex flex-row flex-justify-start">
-  <div class="example">1</div>
-  <div class="example">2</div>
-  <div class="example">3</div>
-  <div class="example">4</div>
+<div class="display-flex flex-row flex-justify-start height-10">
+  <div class="border">1</div>
+  <div class="border">2</div>
+  <div class="border">3</div>
+  <div class="border">4</div>
 </div>
 
-<div class="display-flex flex-row flex-justify-center">
-  <div class="example">1</div>
-  <div class="example">2</div>
-  <div class="example">3</div>
-  <div class="example">4</div>
+<div class="display-flex flex-row flex-justify-center height-10">
+  <div class="border">1</div>
+  <div class="border">2</div>
+  <div class="border">3</div>
+  <div class="border">4</div>
 </div>
 
-<div class="display-flex flex-row flex-justify-end">
-  <div class="example">1</div>
-  <div class="example">2</div>
-  <div class="example">3</div>
-  <div class="example">4</div>
+<div class="display-flex flex-row flex-justify-end height-10">
+  <div class="border">1</div>
+  <div class="border">2</div>
+  <div class="border">3</div>
+  <div class="border">4</div>
 </div>
 </div>
 
-#### Code 
+<div class="usa-accordion">
+  <details>
+    <summary class="usa-accordion__button">
+      <span class="usa-accordion__heading">View code for `flex-justify` examples</span>
+    </summary>
+    <div class="usa-accordion__content usa-prose">
 
 ```html
 <div class="display-flex flex-column flex-justify">
-  <div class="example"></div>
-  <div class="example"></div>
-  <div class="example"></div>
-  <div class="example"></div>
+  <div class="border"></div>
+  <div class="border"></div>
+  <div class="border"></div>
+  <div class="border"></div>
 </div>
 
 <div class="display-flex flex-column flex-justify-start">
-  <div class="example"></div>
-  <div class="example"></div>
-  <div class="example"></div>
-  <div class="example"></div>
+  <div class="border"></div>
+  <div class="border"></div>
+  <div class="border"></div>
+  <div class="border"></div>
 </div>
 
 <div class="display-flex flex-column flex-justify-center">
-  <div class="example"></div>
-  <div class="example"></div>
-  <div class="example"></div>
-  <div class="example"></div>
+  <div class="border"></div>
+  <div class="border"></div>
+  <div class="border"></div>
+  <div class="border"></div>
 </div>
 
 <div class="display-flex flex-column flex-justify-end">
-  <div class="example"></div>
-  <div class="example"></div>
-  <div class="example"></div>
-  <div class="example"></div>
+  <div class="border"></div>
+  <div class="border"></div>
+  <div class="border"></div>
+  <div class="border"></div>
 </div>
 
 <div class="display-flex flex-row flex-justify">
-  <div class="example"></div>
-  <div class="example"></div>
-  <div class="example"></div>
-  <div class="example"></div>
+  <div class="border"></div>
+  <div class="border"></div>
+  <div class="border"></div>
+  <div class="border"></div>
 </div>
 
 <div class="display-flex flex-row flex-justify-start">
-  <div class="example"></div>
-  <div class="example"></div>
-  <div class="example"></div>
-  <div class="example"></div>
+  <div class="border"></div>
+  <div class="border"></div>
+  <div class="border"></div>
+  <div class="border"></div>
 </div>
 
 <div class="display-flex flex-row flex-justify-center">
-  <div class="example"></div>
-  <div class="example"></div>
-  <div class="example"></div>
-  <div class="example"></div>
+  <div class="border"></div>
+  <div class="border"></div>
+  <div class="border"></div>
+  <div class="border"></div>
 </div>
 
 <div class="display-flex flex-row flex-justify-end">
-  <div class="example"></div>
-  <div class="example"></div>
-  <div class="example"></div>
-  <div class="example"></div>
+  <div class="border"></div>
+  <div class="border"></div>
+  <div class="border"></div>
+  <div class="border"></div>
 </div>
 ```
+
+    </div>
+  </details>
+</div>
 
 ### Order 
 CSS Property: `order` 
 
+Changes where an item appears on screen without moving it in the HTML. Items are sorted from the lowest 
+number to the highest. `.order-first` puts an item before all the others, and `.order-last` puts it after them.
+
+- **Source order**: `order` changes only what people see. Screen readers and keyboard focus still follow the 
+HTML order, so a different visual order can make the page confusing to read or navigate. Keep the visual 
+order matching the source order. If the content needs to appear in a different order, move it in the HTML.
+
 <div class="docs-grid-example not-content">
 <div class="grid-row">
   <div class="grid-col order-11">11</div>
@@ -675,7 +793,13 @@ CSS Property: `order`
 </div>
 </div>
 
-#### Code 
+<div class="usa-accordion">
+  <details>
+    <summary class="usa-accordion__button">
+      <span class="usa-accordion__heading">View code for `order` examples</span>
+    </summary>
+    <div class="usa-accordion__content usa-prose">
+
 ```html
 <div class="grid-row">
   <div class="grid-col order-11">11</div>
@@ -695,6 +819,10 @@ CSS Property: `order`
   <div class="grid-col order-first">first</div>
 </div>
 ```
+
+    </div>
+  </details>
+</div>
 
 ## Advanced settings
 
@@ -709,7 +837,7 @@ and higher, following a mobile-first methodology.
 #### Output
 
 ```css
-@media all and (min-width: 40rem) {
+@media all and (min-width: 40em) {
   .tablet\:order-8 {
     order: 8;
   }

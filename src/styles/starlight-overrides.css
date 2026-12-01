@@ -147,5 +147,10 @@ a.site-title {
 }
 
 .sl-markdown-content .usa-accordion {
-  margin-top: 1rem;
+  margin-bottom: 1rem;
+  margin-top: 2rem;
+}
+
+.sl-markdown-content .usa-accordion__content {
+  padding: 0;
 }
