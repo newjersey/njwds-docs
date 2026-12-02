@@ -61,6 +61,7 @@
 .docs-grid-example [class*="grid-gap"] [class*="grid-col"] > * {
   background-color: #fff;
   border: 1px solid;
+  color: #0076d6;
   padding: 1rem;
 }
 
@@ -70,6 +71,7 @@
 
 .utility-class {
   display: inline-block;
+  color: #1c1d1f;
   font-family:
     Roboto Mono Web,
     Bitstream Vera Sans Mono,
