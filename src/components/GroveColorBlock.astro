@@ -53,7 +53,7 @@ function contrastingBackground(hex?: string): string {
   </span>
 ) : (color || className) && (
   <div
-    class:list={["height-4 width-4 radius-sm grove-color-block", className]}
+    class:list={["square-4 radius-sm grove-color-block", className]}
     style={color && `background-color: ${color};`}
     role="img"
     aria-label={`Color swatch for: ${color || className}`}

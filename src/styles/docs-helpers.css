@@ -50,11 +50,9 @@
 
 /* Makes grid columns visible in layout grid examples */
 .docs-grid-example .grid-row:not([class*="grid-gap"]) [class*="grid-col"] {
-  border: 1px solid;
   padding: 0.5rem;
 }
 .docs-grid-example [class*="grid-col"] {
-  background-color: #e1e7f1;
   text-align: center;
 }
 
@@ -63,6 +61,11 @@
   border: 1px solid;
   color: #0076d6;
   padding: 1rem;
+}
+
+.docs-grid-example [class*="grid-gap"] [class*="grid-col"] > .bg-primary {
+  background-color: #0076d6;
+  color: #fff;
 }
 
 .docs-grid-example .grid-row {

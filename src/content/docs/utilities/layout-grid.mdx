@@ -16,13 +16,13 @@ corresponding code are an example of an in-depth look at how the grid comes toge
 ```html
 <div class="grid-container">
   <div class="grid-row">
-    <div class="tablet:grid-col">tablet:grid-col</div>
-    <div class="tablet:grid-col">tablet:grid-col</div>
-    <div class="tablet:grid-col">tablet:grid-col</div>
+    <div class="tablet:grid-col-4">tablet:grid-col-4</div>
+    <div class="tablet:grid-col-4">tablet:grid-col-4</div>
+    <div class="tablet:grid-col-4">tablet:grid-col-4</div>
   </div>
 </div>
 ```
-This example code creates three equal-width columns on tablet, desktop, and widescreen devices by using our 
+This example code creates three equal-width columns on tablet, desktop, and widescreen devices by using 
 predefined grid classes. Those columns are centered in the page with the parent `grid-container` container.
 
 The following sections break the layout grid down and describe how it works.
@@ -68,26 +68,35 @@ below the tablet breakpoint).
 row and code.
 
 <div class="docs-grid-example not-content">
-  <div class="grid-container">
     <div class="grid-row">
-      <div class="grid-col-auto">.grid-col-auto</div>
-      <div class="grid-col">.grid-col</div>
-      <div class="grid-col-fill">.grid-col-fill</div>
-      <div class="grid-col-auto">.grid-col-auto</div>
+      <div class="grid-col-auto minw-6"><div class="height-6 bg-primary"></div></div>
+      <div class="grid-col"><div class="height-6 bg-primary"></div></div>
+      <div class="grid-col-fill"><div class="height-6 bg-primary"></div></div>
+      <div class="grid-col-auto minw-6"><div class="height-6 bg-primary"></div></div>
     </div>
-  </div>
 </div>
+
+<div class="usa-accordion">
+  <details>
+    <summary class="usa-accordion__button">
+      <span class="usa-accordion__heading">View code for variable-width content examples</span>
+    </summary>
+    <div class="usa-accordion__content usa-prose">
 
 ```html
 <div class="grid-container">
   <div class="grid-row">
-    <div class="grid-col-auto">.grid-col-auto</div>
+    <div class="grid-col-auto minw-6">.grid-col-auto</div>
     <div class="grid-col">.grid-col</div>
     <div class="grid-col-fill">.grid-col-fill</div>
-    <div class="grid-col-auto">.grid-col-auto</div>
+    <div class="grid-col-auto minw-6">.grid-col-auto</div>
   </div>
 </div>
 ```
+
+    </div>
+  </details>
+</div>
 
 ## Responsive classes
 
@@ -101,20 +110,27 @@ classes. Specify a numbered class when you need a column of a specific width; ot
 
 <div class="docs-grid-example not-content">
   <div class="grid-row">
-    <div class="grid-col-1">1</div>
-    <div class="grid-col-2">2</div>
-    <div class="grid-col-3">3</div>
-    <div class="grid-col-4">4</div>
-    <div class="grid-col-2">2</div>
+    <div class="grid-col-1"><div class="height-6 bg-primary"></div></div>
+    <div class="grid-col-2"><div class="height-6 bg-primary"></div></div>
+    <div class="grid-col-3"><div class="height-6 bg-primary"></div></div>
+    <div class="grid-col-4"><div class="height-6 bg-primary"></div></div>
+    <div class="grid-col-2"><div class="height-6 bg-primary"></div></div>
   </div>
 
 
   <div class="grid-row">
-    <div class="grid-col-8">8</div>
-    <div class="grid-col-2">2</div>
-    <div class="grid-col-2">2</div>
+    <div class="grid-col-8"><div class="height-6 bg-primary"></div></div>
+    <div class="grid-col-2"><div class="height-6 bg-primary"></div></div>
+    <div class="grid-col-2"><div class="height-6 bg-primary"></div></div>
   </div>
 </div>
+
+<div class="usa-accordion">
+  <details>
+    <summary class="usa-accordion__button">
+      <span class="usa-accordion__heading">View code for same at all breakpoints examples</span>
+    </summary>
+    <div class="usa-accordion__content usa-prose">
 
 ```html
 <div class="grid-row">
@@ -132,6 +148,10 @@ classes. Specify a numbered class when you need a column of a specific width; ot
 </div>
 ```
 
+    </div>
+  </details>
+</div>
+
 ### Stacked columns at narrow widths
 
 Columns are full-width until the narrowest breakpoint specified in a `.grid-col` class. For instance, using a 
@@ -139,18 +159,27 @@ single set of `tablet:grid-col-*` classes, you can create a basic grid system th
 displaying as columns at the tablet breakpoint (`tablet:`) as illustrated in the following rows and 
 corresponding code.
 
+<GroveGridRuler />
+
 <div class="docs-grid-example not-content">
   <div class="grid-row">
-    <div class="tablet:grid-col">.tablet:grid-col</div>
-    <div class="tablet:grid-col">.tablet:grid-col</div>
-    <div class="tablet:grid-col">.tablet:grid-col</div>
+    <div class="tablet:grid-col"><div class="height-6 bg-primary"></div></div>
+    <div class="tablet:grid-col"><div class="height-6 bg-primary"></div></div>
+    <div class="tablet:grid-col"><div class="height-6 bg-primary"></div></div>
   </div>
 
   <div class="grid-row">
-    <div class="tablet:grid-col-4">.tablet:grid-col-4</div>
-    <div class="tablet:grid-col-8">.tablet:grid-col-8</div>
+    <div class="tablet:grid-col-4"><div class="height-6 bg-primary"></div></div>
+    <div class="tablet:grid-col-8"><div class="height-6 bg-primary"></div></div>
   </div>
 </div>
+
+<div class="usa-accordion">
+  <details>
+    <summary class="usa-accordion__button">
+      <span class="usa-accordion__heading">View code for stacked columns examples</span>
+    </summary>
+    <div class="usa-accordion__content usa-prose">
 
 ```html
 <div class="grid-row">
@@ -165,28 +194,41 @@ corresponding code.
 </div>
 ```
 
+    </div>
+  </details>
+</div>
+
 ### Mix and match
 
 Don’t want your columns to simply stack in some breakpoints? Use a combination of different classes for each 
 breakpoint as needed. See the following example rows and corresponding code for a better idea of how it all works.
 
+<GroveGridRuler />
+
 <div class="docs-grid-example not-content">
   <div class="grid-row">
-    <div class="tablet:grid-col-8">.tablet:grid-col-8</div>
-    <div class="grid-col-6 tablet:grid-col-4">.grid-col-6 .tablet:grid-col-4</div>
+    <div class="tablet:grid-col-8"><div class="height-6 bg-primary"></div></div>
+    <div class="grid-col-6 tablet:grid-col-4"><div class="height-6 bg-primary"></div></div>
   </div>
 
   <div class="grid-row">
-    <div class="grid-col-6 tablet:grid-col-4">.grid-col-6 .tablet:grid-col-4</div>
-    <div class="grid-col-6 tablet:grid-col-4">.grid-col-6 .tablet:grid-col-4</div>
-    <div class="grid-col-6 tablet:grid-col-4">.grid-col-6 .tablet:grid-col-4</div>
+    <div class="grid-col-6 tablet:grid-col-4"><div class="height-6 bg-primary"></div></div>
+    <div class="grid-col-6 tablet:grid-col-4"><div class="height-6 bg-primary"></div></div>
+    <div class="grid-col-6 tablet:grid-col-4"><div class="height-6 bg-primary"></div></div>
   </div>
 
   <div class="grid-row">
-    <div class="grid-col-6">.grid-col-6</div>
-    <div class="grid-col-6">.grid-col-6</div>
+    <div class="grid-col-6"><div class="height-6 bg-primary"></div></div>
+    <div class="grid-col-6"><div class="height-6 bg-primary"></div></div>
   </div>
 </div>
+
+<div class="usa-accordion">
+  <details>
+    <summary class="usa-accordion__button">
+      <span class="usa-accordion__heading">View code for mix and match examples</span>
+    </summary>
+    <div class="usa-accordion__content usa-prose">
 
 ```html
 <!-- Stack the columns on mobile by making one full-width and the other half-width -->
@@ -209,6 +251,10 @@ breakpoint as needed. See the following example rows and corresponding code for 
 </div>
 ```
 
+    </div>
+  </details>
+</div>
+
 ## Offsetting columns
 
 `.grid-offset-[1-12]` offsets an item by the specified number of grid columns as shown in the following example.
@@ -217,15 +263,26 @@ breakpoint as needed. See the following example rows and corresponding code for 
 
 <div class="docs-grid-example not-content">
   <div class="grid-row">
-    <div class="grid-col-8 grid-offset-4">.grid-col-8 .grid-offset-4</div>
+    <div class="grid-col-8 grid-offset-4"><div class="height-6 bg-primary"></div></div>
   </div>
 </div>
 
+<div class="usa-accordion">
+  <details>
+    <summary class="usa-accordion__button">
+      <span class="usa-accordion__heading">View code for offset columns examples</span>
+    </summary>
+    <div class="usa-accordion__content usa-prose">
+
 ```html
 <div class="grid-row">
-  <div class="grid-col-8 grid-offset-4">.grid-col-8 .grid-offset-4</div>
+  <div class="grid-col-8 grid-offset-4"></div>
 </div>
 ```
+
+    </div>
+  </details> 
+</div>
 
 ## Column wrapping
 
@@ -235,11 +292,18 @@ Items wrap when the sum of the grid columns is more than 12 as shown in the foll
 
 <div class="docs-grid-example not-content">
   <div class="grid-row">
-    <div class="grid-col-8">.grid-col-8</div>
-    <div class="grid-col-3">.grid-col-3</div>
-    <div class="grid-col-5">.grid-col-5</div>
+    <div class="grid-col-8"><div class="height-6 bg-primary"></div></div>
+    <div class="grid-col-3"><div class="height-6 bg-primary"></div></div>
+    <div class="grid-col-5"><div class="height-6 bg-primary"></div></div>
   </div>
 </div>
+
+<div class="usa-accordion">
+  <details>
+    <summary class="usa-accordion__button">
+      <span class="usa-accordion__heading">View code for column wrapping examples</span>
+    </summary>
+    <div class="usa-accordion__content usa-prose">
 
 ```html
 <div class="grid-row">
@@ -248,6 +312,10 @@ Items wrap when the sum of the grid columns is more than 12 as shown in the foll
   <div class="grid-col-5">.grid-col-5</div>
 </div>
 ```
+
+    </div>
+  </details>
+</div>
 
 ## Gutters
 
@@ -261,30 +329,35 @@ Add `grid-gap` to a grid row to add a gap (or gutter) between each column in the
 <div class="docs-grid-example not-content">
 <div class="grid-row grid-gap">
   <div class="grid-col-4">
-    <div>.grid-col-4</div>
+    <div class="height-6 bg-primary"></div>
   </div>
   <div class="grid-col-4">
-    <div>.grid-col-4</div>
+    <div class="height-6 bg-primary"></div>
   </div>
   <div class="grid-col-4">
-    <div>.grid-col-4</div>
+    <div class="height-6 bg-primary"></div>
   </div>
 </div>
 </div>
 
+<div class="usa-accordion">
+  <details>
+    <summary class="usa-accordion__button">
+      <span class="usa-accordion__heading">View code for default gutter examples</span>
+    </summary>
+    <div class="usa-accordion__content usa-prose">
+
 ```html
 <div class="grid-row grid-gap">
-  <div class="grid-col-4">
-    <div>.grid-col-4</div>
-  </div>
-  <div class="grid-col-4">
-    <div>.grid-col-4</div>
-  </div>
-  <div class="grid-col-4">
-    <div>.grid-col-4</div>
-  </div>
+  <div class="grid-col-4"></div>
+  <div class="grid-col-4"></div>
+  <div class="grid-col-4"></div>
 </div>
 ```
+
+    </div>
+  </details>
+</div>
 
 ### Large gutter
 
@@ -298,30 +371,35 @@ The following example row and code illustrate large gutters.
 <div class="docs-grid-example not-content">
 <div class="grid-row grid-gap-lg">
   <div class="grid-col-4">
-    <div>.grid-col-4</div>
+    <div class="height-6 bg-primary"></div>
   </div>
   <div class="grid-col-4">
-    <div>.grid-col-4</div>
+    <div class="height-6 bg-primary"></div>
   </div>
   <div class="grid-col-4">
-    <div>.grid-col-4</div>
+    <div class="height-6 bg-primary"></div>
   </div>
 </div>
 </div>
 
+<div class="usa-accordion">
+  <details>
+    <summary class="usa-accordion__button">
+      <span class="usa-accordion__heading">View code for large gutter examples</span>
+    </summary>
+    <div class="usa-accordion__content usa-prose">
+
 ```html
 <div class="grid-row grid-gap-lg">
-  <div class="grid-col-4">
-    <div>.grid-col-4</div>
-  </div>
-  <div class="grid-col-4">
-    <div>.grid-col-4</div>
-  </div>
-  <div class="grid-col-4">
-    <div>.grid-col-4</div>
-  </div>
+  <div class="grid-col-4"></div>
+  <div class="grid-col-4"></div>
+  <div class="grid-col-4"></div>
 </div>
 ```
+
+    </div>
+  </details>
+</div>
 
 ## Advanced settings
 
@@ -332,7 +410,9 @@ following a mobile-first methodology.
 
 #### Example
 
-`.tablet:grid-col-4`
+```html
+<div class="tablet:grid-col-4">Column content</div>
+```
 
 #### Output
 
