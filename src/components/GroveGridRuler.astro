@@ -1,0 +1,12 @@
+---
+/** Numbered 1–12 column ruler shown above layout grid examples. */
+const columnNumbers = Array.from({ length: 12 }, (_, i) => i + 1);
+---
+
+<div aria-hidden="true" class="grid-row margin-top-3 font-mono-xs border-left border-gray-30 not-content">
+  {columnNumbers.map((columnNumber) => (
+    <div class="grid-col-1 border-right border-gray-30">
+      <div class="text-center padding-x-05">{columnNumber}</div>
+    </div>
+  ))}
+</div>
