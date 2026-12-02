@@ -1073,14 +1073,21 @@ and higher, following a mobile-first methodology.
 
 #### Example
 
-`.tablet:order-8`
+```html
+<div class="tablet:order-2">...</div>
+<div class="tablet:order-1">...</div>
+```
 
 #### Output
 
 ```css
 @media all and (min-width: 40em) {
-  .tablet\:order-8 {
-    order: 8;
+  .tablet\:order-1 {
+    order: 1;
+  }
+  
+  .tablet\:order-2 {
+    order: 2;
   }
 }
 ```

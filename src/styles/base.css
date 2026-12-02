@@ -68,10 +68,6 @@ table code {
     vertical-align: top;
   }
 
-  tr td:first-child {
-    min-width: 200px;
-  }
-
   @media (min-width: 30rem) {
     display: table;
   }
