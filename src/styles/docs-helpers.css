@@ -39,38 +39,48 @@
 }
 
 .docs-grid-example {
-    font-family: Roboto Mono Web, Bitstream Vera Sans Mono, Consolas, Courier, monospace;
-    font-size: .89rem;
+  font-family:
+    Roboto Mono Web,
+    Bitstream Vera Sans Mono,
+    Consolas,
+    Courier,
+    monospace;
+  font-size: 0.89rem;
 }
 
 /* Makes grid columns visible in layout grid examples */
 .docs-grid-example .grid-row:not([class*="grid-gap"]) [class*="grid-col"] {
   border: 1px solid;
-  padding: .5rem;
+  padding: 0.5rem;
 }
 .docs-grid-example [class*="grid-col"] {
   background-color: #e1e7f1;
   text-align: center;
 }
 
-.docs-grid-example [class*=grid-gap] [class*=grid-col]>* {
-    background-color: #fff;
-    border: 1px solid;
-    padding: 1rem;
+.docs-grid-example [class*="grid-gap"] [class*="grid-col"] > * {
+  background-color: #fff;
+  border: 1px solid;
+  padding: 1rem;
 }
 
 .docs-grid-example .grid-row {
-    margin-top: .5rem;
+  margin-top: 0.5rem;
 }
 
 .utility-class {
   display: inline-block;
-  font-family: Roboto Mono Web, Bitstream Vera Sans Mono, Consolas, Courier, monospace;
-  font-size: .83rem;
+  font-family:
+    Roboto Mono Web,
+    Bitstream Vera Sans Mono,
+    Consolas,
+    Courier,
+    monospace;
+  font-size: 0.77rem;
   padding-bottom: 2px;
   padding-top: 2px;
-  padding-left: .25rem;
-  padding-right: .25rem;
+  padding-left: 0.25rem;
+  padding-right: 0.25rem;
   border-radius: 2px;
   background-color: #f0f0f0;
   margin: 0;
