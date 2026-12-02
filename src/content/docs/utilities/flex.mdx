@@ -365,25 +365,21 @@ Sets whether items line up side by side (`.flex-row`) or stack top to bottom (`.
     <div class="usa-accordion__content usa-prose">
 
 ```html
-<div class="grid-row flex-column margin-top-2 not-content">
-  <div class="grid-col flex-1 padding-1px margin-top-0">
-    <div class="height-6 bg-primary">
-    </div>
+<div class="grid-row flex-column">
+  <div class="grid-col flex-1">
+    <div>content</div>
   </div>
-  <div class="grid-col flex-1 padding-1px margin-top-0">
-    <div class="height-6 bg-primary">
-    </div>
+  <div class="grid-col flex-1">
+    <div>content</div>
   </div>
 </div>
 
-<div class="grid-row flex-row margin-top-2 not-content">
-  <div class="grid-col flex-1 padding-1px margin-top-0">
-    <div class="height-6 bg-primary">
-    </div>
+<div class="grid-row flex-row">
+  <div class="grid-col flex-1">
+    <div>content</div>
   </div>
-  <div class="grid-col flex-1 padding-1px margin-top-0">
-    <div class="height-6 bg-primary">
-    </div>
+  <div class="grid-col flex-1">
+    <div>content</div>
   </div>
 </div>
 ```
@@ -441,27 +437,27 @@ users zoom in. Check `.flex-no-wrap` layouts at narrow widths.</p>
     <div class="usa-accordion__content usa-prose">
 
 ```html 
-<div class="grid-row flex-wrap not-content">
-  <div class="grid-col-6 padding-1px">
-    <div class="height-6 bg-primary"></div>
+<div class="grid-row flex-wrap">
+  <div class="grid-col-6">
+    <div>content</div>
   </div>
-  <div class="grid-col-6 padding-1px">
-    <div class="height-6 bg-primary"></div>
+  <div class="grid-col-6">
+    <div>content</div>
   </div>
-  <div class="grid-col-6 padding-1px">
-    <div class="height-6 bg-primary"></div>
+  <div class="grid-col-6">
+    <div>content</div>
   </div>
 </div>
 
-<div class="grid-row flex-no-wrap not-content">
+<div class="grid-row flex-no-wrap">
   <div class="grid-col-6 padding-1px">
-    <div class="height-6 bg-primary"></div>
+    <div>content</div>
   </div>
-  <div class="grid-col-6 padding-1px">
-    <div class="height-6 bg-primary"></div>
+  <div class="grid-col-6">
+    <div>content</div>
   </div>
-  <div class="grid-col-6 padding-1px">
-    <div class="height-6 bg-primary"></div>
+  <div class="grid-col-6">
+    <div>content</div>
   </div>
 </div>
 ```
@@ -1085,7 +1081,7 @@ and higher, following a mobile-first methodology.
   .tablet\:order-1 {
     order: 1;
   }
-  
+
   .tablet\:order-2 {
     order: 2;
   }
