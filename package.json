@@ -34,7 +34,7 @@
     "@types/eslint__js": "^9.14.0",
     "astro-eslint-parser": "^3.2.0",
     "axe-core": "^4.14.1",
-    "cspell": "^10.5.2",
+    "cspell": "^10.7.0",
     "eslint": "^10.14.0",
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-astro": "^3.2.1",
