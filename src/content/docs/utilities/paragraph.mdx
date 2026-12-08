@@ -13,14 +13,31 @@ export const displayContent = 'In compliance with the request of a friend of min
   description={frontmatter.description}
   wcagBadge={false} />
 
-CSS Properties: `max-width` `text-align` `text-indent`
+CSS Properties: `line-height` `max-width` `text-align` `text-indent`
 
 ## Basic settings
 
-{ /*
-
 ### Line height
 CSS property: `line-height`
+
+| Name | Value | Preview |
+| ----------- | ----------- | ----------- |
+| `.line-height-1` | 1 | <p class="line-height-1">{displayContent}</p>  |
+| `.line-height-2` | 1.2 | <p class="line-height-2">{displayContent}</p>  |
+| `.line-height-3` | 1.4 | <p class="line-height-3">{displayContent}</p>  |
+| `.line-height-4` | 1.5 | <p class="line-height-4">{displayContent}</p>  |
+| `.line-height-5` | 1.6 | <p class="line-height-5">{displayContent}</p>  |
+| `.line-height-6` | 1.8 | <p class="line-height-6">{displayContent}</p>  |
+
+**Note:** These generic line-height utilities are independent of typeface categories.
+
+#### Responsive variants
+Responsive variants are available for all six generic line-height utilities using the following breakpoint prefixes:
+`card-flag:`, `desktop:`, `mobile-lg:`, and `tablet:`.
+
+For example, `tablet:line-height-1` applies a line height of 1 at the tablet breakpoint and above.
+
+{ /*
 
 #### line-height-sans
 
