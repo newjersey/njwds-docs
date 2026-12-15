@@ -1,0 +1,121 @@
+---
+title: Outage indicator
+description: Documentation for outage indicator.
+---
+
+import { STORYBOOK_BASE_URL } from '@config/storybook';
+
+
+<PageHeader
+  name="Outage indicator"
+  category="PATTERNS"
+  description="Indicate a full page or feature is experiencing an interruption of service."
+/>
+  
+## Outage indicator usage
+![Top portion of documentation page template displaying an outage indicator below the banner component.](../../../assets/Outageindicator.png)
+
+### What to do
+- Refer to the table below to determine which component and placement to use for the outage indicator, based on the situation.
+- Add the outage indicator to websites or tools to warn users of upcoming planned interruption or current downtime, or to let users know that a service interruption has been resolved.
+- Remove the outage indicator when the planned or unplanned interruption is over.
+
+###  What not to do
+- Do not design a custom component for the outage indicator. Use the component recommended based on the scenario: either an alert, site alert, dismissable alert, or email notification.
+- Do not leave the outage indicator on a page beyond the time of the interruption of service. 
+
+
+## Usage guidance
+
+### Planned downtime 
+
+#### Maintenance window 
+
+| Context | Component | Timing | State | Location |
+| ----------- | ----------- | ----------- | ----------- | ----------- |
+| Full system | [Dismissable alert](https://grove.nj.gov/reference/alert/#dismissible-alerts) | Before downtime, during downtime | Info, Warning | Top of page |
+| Feature | [Dismissable alert](https://grove.nj.gov/reference/alert/#dismissible-alerts) | Before downtime, during downtime | Info, Warning | In context |
+
+
+#### System migration 
+
+| Context | Component | Timing | State | Location |
+| ----------- | ----------- | ----------- | ----------- | ----------- |
+| Full system | Email notification, [Site alert](https://grove.nj.gov/reference/sitealert/) | Before downtime, during downtime | Info, Warning | Top of page |
+| Feature | Email notification, [Alert](https://grove.nj.gov/reference/alert/)  | Before downtime, during downtime | Info, Warning | In context |
+
+
+#### Night or weekly batch processing 
+
+| Context | Component | Timing | State | Location |
+| ----------- | ----------- | ----------- | ----------- | ----------- |
+| Full system | [Dismissable alert](https://grove.nj.gov/reference/alert/#dismissible-alerts) | Before downtime, during downtime | Info, Warning | Top of page |
+| Feature | [Dismissable alert](https://grove.nj.gov/reference/alert/#dismissible-alerts)  | Before downtime, during downtime | Info, Warning | In context |
+
+#### Upstream maintenance 
+
+| Context | Component | Timing | State | Location |
+| ----------- | ----------- | ----------- | ----------- | ----------- |
+| Full system | If user impacting, [Site alert](https://grove.nj.gov/reference/sitealert/) | Before downtime, during downtime | Info, Warning | Top of page |
+| Feature | If user impacting, [Alert](https://grove.nj.gov/reference/alert/)  | Before downtime, during downtime | Info, Warning | In context |
+
+### Unplanned outages 
+
+#### Full system outage 
+
+| Scenario | Component | Timing | State | Location |
+| ----------- | ----------- | ----------- | ----------- | ----------- |
+| Full internal outage | [Site alert](https://grove.nj.gov/reference/sitealert/) or full page error | During downtime | Emergency or Error | Top of page or full page |
+| Full external outage (login, payment) | [Site alert](https://grove.nj.gov/reference/sitealert/) | During downtime | Error or Warning | Top of page |
+
+#### Call center or phone line outage 
+
+| Context | Component | Timing | State | Location |
+| ----------- | ----------- | ----------- | ----------- | ----------- |
+| Full system | [Site alert](https://grove.nj.gov/reference/sitealert/) | During downtime | Error | Top of page |
+| Feature | [Alert](https://grove.nj.gov/reference/alert/) | During downtime | Warning | In context |
+
+#### One feature outage 
+
+| Context | Component | Timing | State | Location |
+| ----------- | ----------- | ----------- | ----------- | ----------- |
+| Feature | [Alert](https://grove.nj.gov/reference/alert/) | During downtime | Error | In context |
+
+
+### Partial or degraded service 
+
+#### Long processing delays
+
+| Context | Component | Timing | State | Location |
+| ----------- | ----------- | ----------- | ----------- | ----------- |
+| Full system | If user impacting, [Site alert](https://grove.nj.gov/reference/sitealert/) | During downtime | Info | Top of page |
+| Feature | If user impacting, [Alert](https://grove.nj.gov/reference/alert/)  | During downtime | Info | In context |
+
+#### Severe slowness
+
+| Context | Component | Timing | State | Location |
+| ----------- | ----------- | ----------- | ----------- | ----------- |
+| Full system | If user impacting, [Slim Site alert](https://grove.nj.gov/reference/sitealert/#size-variants) | During downtime | Warning | Top of page |
+| Feature | If user impacting, [Slim Alert](https://grove.nj.gov/reference/alert/#size-variants)  | During downtime | Warning | In context |
+
+
+#### Stale data
+
+| Context | Component | Timing | State | Location |
+| ----------- | ----------- | ----------- | ----------- | ----------- |
+| Full system | If user impacting, [Slim Site alert](https://grove.nj.gov/reference/sitealert/#size-variants) | During downtime | Info | Top of page |
+| Feature | If user impacting, [Slim Alert](https://grove.nj.gov/reference/alert/#size-variants)  | During downtime | Info | In context |
+
+### Service restored 
+
+| Context | Component | Timing | State | Location |
+| ----------- | ----------- | ----------- | ----------- | ----------- |
+| Full system | If user impacting, [Slim Site alert](https://grove.nj.gov/reference/sitealert/#size-variants) | On resolution | Success | Top of page |
+| Feature | If user impacting, [Slim Alert](https://grove.nj.gov/reference/alert/#size-variants)  | On resolution | Success | In context |
+
+
+
+## Related
+- [Alert](https://grove.nj.gov/reference/alert/) component
+- [Site alert](https://grove.nj.gov/reference/sitealert/) component
+
