@@ -108,6 +108,24 @@ Web components can be themed with CSS custom properties named `--grove-<componen
 
 Tag names and custom property names are part of Grove's public API, so renaming either is a breaking change.
 
+### Use Grove design tokens
+
+Grove's design tokens are published separately as `@newjersey/tokens`. The package includes CSS custom properties named `--grove-<category>-<name>` (for example, `--grove-color-base`). Components that support tokens use those values when the tokens are loaded on the page, and Grove's built-in values when they aren't.
+
+Install the package, then import the tokens stylesheet once, for example in your app's global CSS:
+
+```bash
+npm install @newjersey/tokens
+```
+
+```css
+@import "@newjersey/tokens/css/tokens.css";
+```
+
+Each component's page lists the tokens it uses. A component's own custom properties (such as `--grove-divider-color`) still take priority over tokens.
+
+> **Using the CDN?** Design tokens aren't available from the CDN yet. Install them with npm to use them.
+
 ## Where to get help
 
 - **Slack:** [#grove-all](https://njcio.slack.com/archives/C05CV8H2QJU) — primary support channel for design, engineering, and content questions
