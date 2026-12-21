@@ -1,9 +1,11 @@
 {
   "version": "0.2",
-  "language": "en",
+  "import": ["@cspell/dict-es-es/cspell-ext.json"],
+  "language": "en,es",
   "ignoreWords": [],
   "ignorePaths": [
     "node_modules/**",
+    "superpowers",
     ".git/**",
     "dist/**",
     "coverage/**",
