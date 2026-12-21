@@ -79,6 +79,11 @@ export default defineConfig({
           items: [{ autogenerate: { directory: "content" } }],
         },
         {
+          label: "Translation",
+          collapsed: true,
+          items: [{ autogenerate: { directory: "translation" } }],
+        },
+        {
           label: "Styles",
           collapsed: true,
           items: [{ autogenerate: { directory: "styles" } }],
