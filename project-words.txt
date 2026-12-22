@@ -2,6 +2,8 @@ bitstream
 browsability
 doulas
 exdent
+Endonym
+endonym
 Emehelu
 EIN
 FEIN
@@ -46,3 +48,4 @@ uswds
 wcag
 xlight
 العربية
+ગુજરાતી
