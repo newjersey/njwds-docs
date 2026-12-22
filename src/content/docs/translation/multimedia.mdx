@@ -1,0 +1,70 @@
+---
+title: Multimedia localization
+description: Multimedia guidelines to ensure localization
+sidebar:
+  # Set a custom order for the link (lower numbers are displayed higher up)
+  order: 4
+---
+<PageHeader
+  name="Multimedia localization"
+  description="These guidelines apply to all languages and ensure multimedia content can be understood in multiple contexts."
+  wcagBadge={false}
+/>
+
+## Universally understood iconography
+Avoid culturally specific symbols:
+- **Avoid flags for language selection**: Do not use flags for language selection; many countries are multilingual, and one flag may not represent a language in general.
+- **Avoid region-specific symbols**: Replace culturally specific icons like American-style curbside mailboxes or piggy banks with universal symbols like flat envelopes or coins.
+- **Stick to standard libraries**: Use internationally recognized icons from [Grove icons](https://grove.nj.gov/reference/icon/) or Material Design to ensure global recognition.
+
+## Text separation from graphics
+Never embed text directly inside image assets.
+
+|  <Icon icon="campaign"/> Why | Instead |
+| ----------- | ----------- |
+| Text inside raster files (.png, .jpg) cannot be read or indexed reliably  by screen readers, search engines cannot index embedded text, translation tools can’t easily  extract it for localization, and updating text often requires redesigning entire images | Use HTML/CSS to create text layers, provide translated text layers, and include alt text where applicable, and use SVG with separate text elements when possible |
+
+## Shared formatting (universal symbols)
+Use symbols that are widely understood across languages to save space and keep the same visual structure.
+
+For example, both English and Spanish use the % symbol (e.g., 10%). Using symbols instead of writing out “10 percent” / “diez por ciento” keeps layout footprints mathematically identical.
+
+Other universal symbols:
+- Currency symbols ($, €, £)
+- Mathematical operators (+, −, ×, ÷, =)
+- Percentage (%)
+- Degree symbol (°)
+
+## Video and audio content
+Multilingual multimedia content must meet both civil rights language access requirements and WCAG 2.1 AA accessibility standards. Never rely on auto-generated captions or machine-translated audio for official state communications. If captioning is required by law/policy, ensure caption files are human-verified for accuracy.
+
+### Video content
+
+#### Required:
+- Professionally translated captions: Provide human-translated closed or open captions in all supported languages. Do not use auto-generated captions.
+- Translated on-screen text overlays: Translate all visual text elements embedded in the video, such as titles, key figures/numbers, process steps, lower-thirds, and calls-to-action.
+- Descriptive transcripts: Provide standalone, accessible text transcripts in each target language that include both spoken dialogue and descriptions of critical visual information.
+
+#### Optional but recommended:
+- Voiceover dubbing: Provide localized audio tracks/dubbing for high-priority public service announcements, instructional tutorials, and safety guidance.
+- Multilingual audio descriptions: Provide secondary audio tracks describing key visual elements for blind or low-vision residents across target languages.
+
+#### Video caption standards:
+- Ensure captions are professionally translated or reviewed by a human linguist (avoid auto translations).
+- Match caption timing precisely to the audio track.
+- Include essential non-speech sounds in brackets to preserve context (e.g., [applause], [siren wailing]).
+
+### Audio content (Podcasts & recorded clips)
+
+#### Required:
+- Multilingual transcripts: Every audio file must be accompanied by a full, text transcript in all supported target languages.
+- Language indicators: Clearly indicate the language of the audio file and transcript prior to playback (e.g., “Listen in Spanish / Escuchar en español”).
+
+#### Recommended:
+- Separate dubbed audio files: Offer separate, clearly labeled audio files for translated versions rather than relying solely on text transcripts.
+- Synchronized audio descriptions: Provide synchronized descriptive audio tracks to support accessibility across language versions.
+
+### Audio transcript standards:
+- Provide full text transcripts formatted for high readability, including clear speaker labels, line breaks, and paragraph breaks.
+- Display or link the transcript link prominently near the audio player interface.
+
