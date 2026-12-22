@@ -1,0 +1,51 @@
+---
+title: Layout and component localization
+description: Guidelines to ensure layouts accommodate multiple languages
+sidebar:
+  # Set a custom order for the link (lower numbers are displayed higher up)
+  order: 5
+---
+<PageHeader
+  name="Layout and component localization"
+  description="These guidelines ensure page and component layouts accommodate multiple language formats."
+  wcagBadge={false}
+/>
+
+Languages vary significantly in length. English is compact, while languages such as French, German, Portuguese, or Spanish typically expand text length by 15% to 30%. While long paragraphs expand by about 20% to 30%, short UI strings like button labels or navigation tabs can expand by up to 300%. 
+
+**For example:**
+- A 2-letter button like 'OK' becomes a 7 letter word 'Aceptar' in Spanish or a 13 letter word 'Einverstanden' in German. 
+- A 6-letter word like “Submit” becomes a 17 letter word “Enviar documentos” in Spanish or a 9 letter word in French “Soumettre”. 
+
+Using fixed-width containers or tight horizontal auto-layout frames will truncate or spill outside the card. Always design containers to expand vertically rather than forcing text onto a single fixed horizontal line. 
+ 
+## Spanish
+- **Spanish typically runs 20–30% longer than English**: “Submit” → “Enviar” fits fine, but “Add to Cart” → “Añadir al carrito” or “Learn More” → “Más información” 
+- **Verb-based CTAs need care**: Formal vs. informal address (tú vs. usted)  changes verb conjugation, and inconsistency reads as unprofessional.
+- **Latin America vs. Spain vocabulary differs**: Word choice affects tone and can feel “off” to some audiences if not localized correctly. For example, “coche” means automobile in Spain, while in Venezuela “coche” means stroller. In other Latin American countries, automobile translates to “carro” or “auto”, so the Spanish term “coche” may cause confusion. These regional variants should be taken into consideration while translating to avoid misunderstandings.
+
+### Example:
+In English, the word "Submit" has 6 characters, but when translated to Spanish, it becomes longer: "Enviar documentos" (17 characters). Use fluid or Auto-Layout with vertical wrapping and flexible padding to avoid truncated text.
+
+#### Fluid layout
+<a class="usa-button usa-button--outline grove-button-outline" href="https://grove.nj.gov/translation/layout/">Enviar documentos</a>
+<IconList>
+    <IconListItem icon="check">
+        Container expands to fit
+    </IconListItem>
+</IconList>
+
+#### Fixed container 
+<a class="usa-button usa-button--outline grove-button-outline" href="https://grove.nj.gov/translation/layout/">Enviar docume...</a>
+<IconList>
+    <IconListItem icon="close">
+        Text truncates or overflows
+    </IconListItem>
+</IconList>
+
+For more information on Spanish language translation and localization review the section Spanish language guidelines.
+
+## Chinese (Mandarin & Cantonese)
+- **Chinese is very compact**: Each character carries more meaning, so buttons sized for English text can look empty or oddly padded.
+- **Simplified vs. Traditional**: Mainland China uses Simplified; Taiwan, Hong Kong, and Macau use Traditional. Cantonese-specific phrasing (used in Hong Kong) can differ from standard written Chinese even within Traditional script.
+- **No native concept of capitalization for emphasis**: Visual hierarchy (bold, color, size) has to do the work that “SIGN UP NOW” capital letters would do in English.
