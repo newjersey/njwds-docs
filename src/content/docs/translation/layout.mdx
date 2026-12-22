@@ -14,21 +14,21 @@ sidebar:
 Languages vary significantly in length. English is compact, while languages such as French, German, Portuguese, or Spanish typically expand text length by 15% to 30%. While long paragraphs expand by about 20% to 30%, short UI strings like button labels or navigation tabs can expand by up to 300%. 
 
 **For example:**
-- A 2-letter button like 'OK' becomes a 7 letter word 'Aceptar' in Spanish or a 13 letter word 'Einverstanden' in German. 
-- A 6-letter word like “Submit” becomes a 17 letter word “Enviar documentos” in Spanish or a 9 letter word in French “Soumettre”. 
+- A 2-letter button like 'OK' becomes a 7 letter word '<span lang="es">Aceptar</span>' in Spanish or a 13 letter word '<span lang="de">Einverstanden</span>' in German. 
+- A 6-letter word like “Submit” becomes a 17 letter word “<span lang="es">Enviar documentos</span>” in Spanish or a 9 letter word in French “<span lang="fr">Soumettre</span>”. 
 
 Using fixed-width containers or tight horizontal auto-layout frames will truncate or spill outside the card. Always design containers to expand vertically rather than forcing text onto a single fixed horizontal line. 
  
 ## Spanish
-- **Spanish typically runs 20–30% longer than English**: “Submit” → “Enviar” fits fine, but “Add to Cart” → “Añadir al carrito” or “Learn More” → “Más información” 
-- **Verb-based CTAs need care**: Formal vs. informal address (tú vs. usted)  changes verb conjugation, and inconsistency reads as unprofessional.
-- **Latin America vs. Spain vocabulary differs**: Word choice affects tone and can feel “off” to some audiences if not localized correctly. For example, “coche” means automobile in Spain, while in Venezuela “coche” means stroller. In other Latin American countries, automobile translates to “carro” or “auto”, so the Spanish term “coche” may cause confusion. These regional variants should be taken into consideration while translating to avoid misunderstandings.
+- **Spanish typically runs 20–30% longer than English**: “Submit” → “<span lang="es">Enviar</span>” fits fine, but “Add to Cart” → “<span lang="es">Añadir al carrito</span>” or “Learn More” → “<span lang="es">Más información</span>” 
+- **Verb-based CTAs need care**: Formal vs. informal address (<span lang="es">tú</span> vs. <span lang="es">usted</span>)  changes verb conjugation, and inconsistency reads as unprofessional.
+- **Latin America vs. Spain vocabulary differs**: Word choice affects tone and can feel “off” to some audiences if not localized correctly. For example, “<span lang="es">coche</span>” means automobile in Spain, while in Venezuela “<span lang="es">coche</span>” means stroller. In other Latin American countries, automobile translates to “<span lang="es">carro</span>” or “<span lang="es">auto</span>”, so the Spanish term “<span lang="es">coche</span>” may cause confusion. These regional variants should be taken into consideration while translating to avoid misunderstandings.
 
 ### Example:
-In English, the word "Submit" has 6 characters, but when translated to Spanish, it becomes longer: "Enviar documentos" (17 characters). Use fluid or Auto-Layout with vertical wrapping and flexible padding to avoid truncated text.
+In English, the word "Submit" has 6 characters, but when translated to Spanish, it becomes longer: "<span lang="es">Enviar documentos</span>" (17 characters). Use fluid or Auto-Layout with vertical wrapping and flexible padding to avoid truncated text.
 
 #### Fluid layout
-<a class="usa-button usa-button--outline grove-button-outline" href="https://grove.nj.gov/translation/layout/">Enviar documentos</a>
+<a class="usa-button usa-button--outline grove-button-outline" href="https://grove.nj.gov/translation/layout/" lang="es">Enviar documentos</a>
 <IconList>
     <IconListItem icon="check">
         Container expands to fit
@@ -36,7 +36,7 @@ In English, the word "Submit" has 6 characters, but when translated to Spanish, 
 </IconList>
 
 #### Fixed container 
-<a class="usa-button usa-button--outline grove-button-outline" href="https://grove.nj.gov/translation/layout/">Enviar docume...</a>
+<a class="usa-button usa-button--outline grove-button-outline" href="https://grove.nj.gov/translation/layout/" lang="es">Enviar docume...</a>
 <IconList>
     <IconListItem icon="close">
         Text truncates or overflows
