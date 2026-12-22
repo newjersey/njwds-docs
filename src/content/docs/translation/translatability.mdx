@@ -1,0 +1,79 @@
+---
+title: Writing for translatability
+description: Writing for translatability guidelines
+sidebar:
+  # Set a custom order for the link (lower numbers are displayed higher up)
+  order: 2
+---
+<PageHeader
+  name="Writing for translatability"
+  description="These guidelines apply to all languages and ensure content can be translated accurately and cost-effectively."
+  wcagBadge={false}
+/>
+
+## Prioritize plain language
+Clear, concise English is the foundation of effective translation. [Writing in plain language](https://grove.nj.gov/content/plainlanguage/) minimizes ambiguity, simplifies sentence structures, and makes source text much easier for both human linguists and Machine Translation (MT) engines to process. Preparing content for translatability from the very first draft reduces translation errors, shortens review cycles, and lowers long-term localization costs across all languages.
+
+## Avoid idioms, metaphors, and regionalisms
+Idioms, metaphors, and regionalisms rely heavily on cultural reference points rather than literal definitions. Using these phrases creates critical roadblocks for human translators and completely fails in machine translation. When translated word-for-word, their meaning often collapses or creates unintended confusion: 
+- **Idioms**: Telling a resident to “keep an eye out” for mail translates literally into Spanish as guardar un ojo fuera (physically storing an eye outside).
+- **Metaphors**: Describing a service as a “one-stop shop” translates into many languages as a retail store where items are bought, confusing users looking for official government aid.
+- **Regionalisms**: Using local state jargon or municipal terms like “freeholder” or “township hall” fails in translation because these structures do not exist outside specific geographic regions.
+
+| <Icon icon="check"/> Do | <Icon icon="close"/>  Don’t |
+| ----------- | ----------- |
+| “Check your physical mail for an official eligibility letter.” | “Keep an eye out for a letter in the mail regarding your eligibility.” |
+| “This portal allows you to complete all business licensing in one place.” | “This portal is a one-stop shop for business licensing.” |
+| “Submit your form to your county government office.” | “Submit your form to your freeholder board.” | 
+
+By grounding your writing in literal, plain language, you eliminate cultural and regional ambiguity to ensure vital information remains clear, accurate, and accessible across every community.
+
+## Maintain strict parallel construction
+
+Keep list items and headings grammatically aligned. Using matching sentence structures makes content easier to parse for human translators and translation software. This improves consistency and lowers translation costs. 
+
+To learn more about parallel construction, review the [Grammar and tenses section](https://grove.nj.gov/content/grammarandtenses/#parallel-construction).  
+
+### Why this matters for translation:
+
+When list items share the exact same grammatical structure, translation software and automated tools can recognize repeated patterns and leverage previously translated text far more accurately. Inconsistent grammar within a single list forces translators or automated tools to re-evaluate each item from scratch, increasing the risk of structural errors in the target language.
+
+
+| <Icon icon="check"/> Do | <Icon icon="close"/>  Don’t |  <Icon icon="campaign"/> Why |
+| ----------- | ----------- | ----------- |
+| To qualify, you must: Be a New Jersey resident, Have income below the program limit, Provide valid identification | To qualify, you must: Be a New Jersey resident, Your income is below the limit, Having valid identification | The first item uses a base verb (Be), the second switches to a full noun phrase (Your income is...), and the third uses a gerund (Having). In many target languages, this grammatical mix results in broken or unreadable translated lists. |
+
+## Do not split introductory sentences across bullets
+Never build a lead-in sentence that relies on bullet points to finish the thought. Splitting introductory sentences across bullets creates critical translation failures. 
+
+For general formatting, punctuation, and accessibility guidance on lists, review the [Bulleted and numbered lists section](https://grove.nj.gov/content/formatting/).
+
+### Why this matters for translation:
+In English, Subject-Verb-Object (SVO) order allows a sentence to be “completed” by a bullet fragment (e.g., “You are eligible if you: live in New Jersey”). Many target languages do not share this flexibility:
+- **Word order differs across languages**. Some languages use Subject-Object-Verb (SOV) or verb-first structures, so a fragment that works in English may become grammatically incoherent in another language.
+- **Verb conjugation depends on full sentence context**. Translators and Machine Translation (MT) engines need the complete sentence to correctly conjugate verbs for tense, person, and mood. A fragment like “care for a child under age 6” may translate correctly as a standalone clause, but may translate incorrectly when forced to agree with a lead-in sentence it cannot detect. 
+- **Grammatical gender and agreement require full context**. Many languages (e.g., Spanish, French) require adjectives, articles, and past participles to agree in gender and number with the subject. Translators cannot apply correct agreement when the subject and the descriptive bullet are split into separate translatable segments.
+- **Translation tools process list items as isolated segments**. Computer-Assisted Translation (CAT) tools and MT engines typically translate each bullet as its own unit, without processing the incomplete lead-in sentence. This causes the translated bullet to lose meaning, agreement, or grammatical completeness.
+
+| <Icon icon="check"/> Do | <Icon icon="close"/>  Don’t |  <Icon icon="campaign"/> Why |
+| ----------- | ----------- | ----------- |
+| You may be eligible if any of these apply to you: You are pregnant, You have a disability, You care for a child under age 6 | You may be eligible if you: are pregnant, have a disability, care for a child under age 6 | Each incorrect bullet is a sentence fragment lacking its own subject, so translation tools cannot conjugate or correctly align it. Each correct bullet is a full, independently translatable sentence. |
+
+
+## Acronyms and initialisms
+Do not assume English acronyms or initialisms carry over into other languages. They may not be recognized by non-English speakers. 
+
+To learn more about abbreviated content, review the [Acronyms, abbreviations, and initialisms section](https://grove.nj.gov/content/spelling/#acronyms-abbreviations-and-initialisms). For guidance on translating acronyms, initialisms, and agencies or program names in Spanish, visit the **Spanish language guidelines**. 
+
+### General best practices for translated content:
+- Spell out the full name of agencies or programs on first reference, unless the agency or program already has a recognized acronym/initialism in that language. 
+- When no official translated convention exists, spell out the agency and program names on first reference and include the acronym in parentheses. In subsequent references, use the acronym.
+
+| <Icon icon="check"/> Do | <Icon icon="close"/>  Don’t |  <Icon icon="campaign"/> Why |
+| ----------- | ----------- | ----------- |
+| First reference: Supplemental Nutrition Assistance Program (SNAP), Subsequent references: SNAP | First reference: SNAP, Subsequent references: SNAP | Acronyms and initialisms are often not widely recognized. In addition, spelling out the full name on first reference gives translators the complete term to work with; the acronym or initialism alone provides no translatable content. |
+
+
+This rule — spell out in the first sentence, abbreviate after —  applies to both acronyms and initialisms, so one rule covers both. However, writers or translators sometimes use acronyms loosely to mean any abbreviation, which can cause confusion when discussing pronunciation or localization (e.g., some initialisms don't translate phonetically the same way acronyms might)
+
+For languages not yet covered by this guide, research or gather user feedback to confirm whether these rules still apply.
