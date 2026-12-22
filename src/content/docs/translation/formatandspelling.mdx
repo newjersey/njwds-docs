@@ -18,7 +18,7 @@ If your interface requires a date picker or input field, follow the components g
 
 | <Icon icon="check"/> Do | <Icon icon="close"/>  Don’t |  <Icon icon="campaign"/> Why |
 | ----------- | ----------- | ----------- |
-| March 5, 2025 / 5 de marzo de 2025 | 03/05/2025 | Numeric-only dates are ambiguous across cultures — “03/05/2025” could mean March 5 or May 3, depending on whether the reader uses MM/DD/YYYY or DD/MM/YYYY conventions. Spelling out the month removes the ambiguity entirely. | 
+| March 5, 2025 / <span lang="es">5 de marzo de 2025</span> | 03/05/2025 | Numeric-only dates are ambiguous across cultures — “03/05/2025” could mean March 5 or May 3, depending on whether the reader uses MM/DD/YYYY or DD/MM/YYYY conventions. Spelling out the month removes the ambiguity entirely. | 
 
 ## Numbers & currency
 - **Use 3-letter currency codes**: Always use standard 3-letter ISO currency codes  (e.g., USD, EUR) in forms to eliminate ambiguity 
@@ -32,23 +32,23 @@ If your interface requires a date picker or input field, follow the components g
 To learn more about how to format telephone numbers, review the [Spelling section](https://grove.nj.gov/content/spelling/#dates-times-and-addresses). 
 
 ## Addresses
-- Adapt field labels to local conventions (e.g., “ZIP Code” vs. “Código Postal”)
+- Adapt field labels to local conventions (e.g., “ZIP Code” vs. “<span lang="es">Código Postal</span>”)
 - Provide flexible field sizing for longer international addresses
 
 To learn more about how to format addresses, review the [Spelling section](https://grove.nj.gov/content/spelling/#dates-times-and-addresses). 
 
 ## Global language selection text
 Language switchers and dropdown menus must be designed so that users can instantly identify their preferred language, regardless of the current page language. Using the native name (endonym) ensures that residents who cannot read the current English page can locate their language right away. Including the English or target name alongside it allows state staff, caseworkers, or bilingual navigators to assist residents efficiently.
-- Lead with the native name (endonym): Always display the language name as it is written and spoken by its native speakers (e.g., Español, Français, 한국어).
-- Pair with an English / context label: When space allows, include both the endonym and the English or current page language equivalent (e.g., Español (Spanish) or 한국어 (Korean)).
+- Lead with the native name (endonym): Always display the language name as it is written and spoken by its native speakers (e.g., <span lang="es">Español</span>, <span lang="fr">Français</span>, <span lang="ko">한국어</span>).
+- Pair with an English / context label: When space allows, include both the endonym and the English or current page language equivalent (e.g., <span lang="es">Español</span> (Spanish) or <span lang="ko">한국어</span> (Korean)).
 
 ### Language display examples:
 
 | <Icon icon="check"/> Native Endonym Only (Good) | <Icon icon="close"/>  Single Language / English Only (Avoid) |  <Icon icon="star_outline"/> Bilingual Endonym + English (Best Practice) |
 | ----------- | ----------- | ----------- |
-| Español | Spanish | Español (Spanish) |
-| 中文 | Chinese | 中文 (Chinese) |
-| 한국어 | Korean | 한국어 (Korean) |
-| العربية | Arabic | (Arabic) العربية |
-| ગુજરાતી | Gujarati | ગુજરાતી (Gujarati) |
+| <span lang="es">Español</span> | Spanish | <span lang="es">Español</span> (Spanish) |
+| <span lang="zh">中文</span> | Chinese | <span lang="zh">中文</span> (Chinese) |
+| <span lang="ko">한국어</span> | Korean | <span lang="ko">한국어</span> (Korean) |
+| <span lang="ar" dir="rtl">العربية</span> | Arabic | <span lang="ar" dir="rtl">العربية</span> (Arabic) |
+| <span lang="gu">ગુજરાતી</span> | Gujarati | <span lang="gu">ગુજરાતી</span> (Gujarati) |
 

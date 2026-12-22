@@ -1,6 +1,8 @@
 bitstream
 browsability
 doulas
+docume
+Einverstanden
 exdent
 Endonym
 endonym
@@ -36,6 +38,7 @@ Rachele
 Roselli
 scannability
 sidenav
+Soumettre
 skeuomorphism
 sublist
 timeframe
